@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support – OpenOSC Scope</title>
+<link rel="icon" href="icon.png">
+<style>
+:root{color-scheme:light dark;--bg:#f2f2f7;--card:#fff;--text:#1c1c1e;--sub:#6e6e73;--accent:#0a84ff}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--card:#1c1c1e;--text:#f2f2f7;--sub:#98989d}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:720px;margin:0 auto;padding:48px 20px 64px}header{display:flex;align-items:center;gap:16px;margin-bottom:28px}
+header img{width:64px;height:64px;border-radius:15px}h1{font-size:32px;margin:0;line-height:1.2}header p{margin:2px 0 0;color:var(--sub)}
+section{background:var(--card);border-radius:16px;padding:20px 22px;margin:16px 0}h2{font-size:20px;margin:0 0 8px}
+p,li{margin:6px 0}ul{padding-left:22px}a{color:var(--accent)}nav{margin-top:28px;color:var(--sub);font-size:15px}nav a{margin-right:16px}
+</style>
+</head>
+<body>
+<main>
+<header><img src="icon.png" alt=""><div><h1>Support</h1><p>Help with OpenOSC Scope</p></div></header>
+<section>
+<h2>Contact</h2>
+<p>Questions, bugs or ideas? Write to <a href="mailto:mariusbjerregaard@gmail.com">mariusbjerregaard@gmail.com</a>. Please include your device, its system version, the app version and the instrument's firmware version (shown in the app under Device).</p>
+</section>
+<section>
+<h2>Frequently asked questions</h2>
+<p><strong>What do I need?</strong> A ZT703S or ZT706S with the OpenOSC firmware installed. For Wi-Fi and Bluetooth the instrument also needs the OpenOSC wireless module (ESP32-C3).</p>
+<p><strong>The instrument is not found over USB.</strong> Turn on USB on the instrument under Settings › Files &amp; USB and choose the 200 MHz or 100 MHz performance profile. Plug the cable straight in, without a hub.</p>
+<p><strong>USB on the iPad.</strong> USB works on iPad models with an M-series chip. Switch on the OpenOSC Scope driver in the iPad's Settings › General › Drivers, then unplug the instrument and plug it in again.</p>
+<p><strong>Wi-Fi does not connect.</strong> Join the module's own network (OpenOSC-xxxxxx) and use 192.168.4.1, or put the module on your network and use openosc.local. Allow OpenOSC Scope to use the local network when asked.</p>
+<p><strong>Bluetooth asks for a PIN.</strong> The first connection asks for the wireless module's six-digit PIN.</p>
+<p><strong>Safety.</strong> The instrument's USB port is not isolated: the probe ground is the computer's ground. Never measure mains or other hazardous voltages while the cable is connected.</p>
+</section>
+<nav><a href="index.html">OpenOSC Scope</a><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a></nav>
+</main>
+</body>
+</html>
